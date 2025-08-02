@@ -32,7 +32,7 @@ You can browse products, add them to your cart, change quantities using plus/min
 
 1. **Clone this repository:**
 
-git clone https://github.com/yourusername/laravel-cart.git
+git clone https://github.com/chaitanyakhair/laravel-cart.git
 cd laravel-cart
 
 2. **Install PHP dependencies:**
